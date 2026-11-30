@@ -5,87 +5,167 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>宅食サービスのスキップ・休止・解約の仕組み｜宅食・健康ごはんナビ</title>
 <meta name="description" content="宅食（冷凍宅配弁当）の定期便を調整する方法を解説。スキップ・休止・解約の違い、手続きの締切日（何日前までか）の確認ポイント、冷凍庫の容量管理のコツをまとめました。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F7FBEF] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-white border-b border-lime-100 sticky top-0 z-40">
-  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="font-bold text-lg text-stone-800">宅食・健康ごはん<span class="text-lime-600">ナビ</span></a>
-    <nav class="text-sm space-x-4">
-      <a href="index.html#articles" class="text-stone-600 hover:text-lime-700">記事一覧</a>
-      <a href="privacy.html" class="text-stone-600 hover:text-lime-700">運営者情報</a>
-    </nav>
-  </div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">宅食・健康ごはん<span class="accent">ナビ</span><small>TAKUSHOKU NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-  <p class="text-xs font-bold text-lime-700 bg-lime-50 inline-block px-2 py-1 rounded">宅食の基本</p>
-  <h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">宅食サービスのスキップ・休止・解約の仕組み｜締切日と冷凍庫管理のポイント</h1>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>宅食の基本</span><span class="sep">›</span><span>スキップ・休止・解約の仕組み</span>
+</nav>
 
-  <div class="bg-white rounded-2xl border border-lime-100 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">スキップ・休止・解約は別の手続き</h2>
-    <p>宅食の定期便には、配送を調整するための仕組みが用意されているのが一般的です。似た言葉でも意味が違うため、使い分けを整理します。用語や細かいルールはサービスごとに異なるので、ここでは一般的な考え方として紹介します。</p>
-    <ul class="list-disc pl-6 space-y-1">
-      <li><strong>スキップ</strong>：次回の1回分だけ配送を飛ばすこと。契約は続いたまま、次々回から通常どおり届きます。在庫がたまったときや旅行で不在のときに使います</li>
-      <li><strong>休止（一時停止）</strong>：しばらくの間、配送そのものを止めること。再開の手続きをすると同じ契約のまま再開できるのが一般的です</li>
-      <li><strong>解約</strong>：定期便の契約を終了すること。再び使う場合は新規の申し込みが必要になり、初回割引などは対象外になることがあります</li>
-    </ul>
-    <p>このほか、「配送間隔の変更（週1回→隔週など）」や「1回の食数の変更」で消費ペースに合わせる方法もあります。解約までしなくても、間隔を延ばすだけで続けやすくなるケースは少なくありません。</p>
+<span class="kicker">宅食の基本</span>
+<h1 class="article-title">宅食サービスのスキップ・休止・解約の仕組み｜締切日と冷凍庫管理のポイント</h1>
+<p class="lede">宅食（冷凍宅配弁当）の定期便を調整する方法を解説。スキップ・休止・解約の違い、手続きの締切日（何日前までか）の確認ポイント、冷凍庫の容量管理のコツをまとめました。</p>
+<div class="byline">
+<span class="who">健康ごはん編集部</span>
+<span>公開：2026年11月25日</span>
+<span>読了目安：約5分</span>
+</div>
 
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">締切日（何日前までか）を必ず確認する</h2>
-    <p>スキップや解約の手続きには、次回お届け予定日を基準にした<strong>締切日</strong>が設定されているのが一般的です。締切を過ぎると、その回の配送と請求が確定してしまうため注意が必要です。</p>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>締切は「お届け予定日の数日前まで」とされることが多く、日数はサービスごとに異なります</li>
-      <li>手続きはマイページから行えるサービスが多い一方、解約だけは電話や問い合わせフォームが必要な場合もあります</li>
-      <li>手続き完了のメールや画面の表示で、実際に反映されたかを確認する</li>
-      <li>締切日はマイページの「次回お届け内容」の画面などに表示されていることが多いので、申し込み直後に一度確認しておくと安心です</li>
-    </ul>
-    <p>具体的な日数や手順はサービスごとに異なり、変更されることもあります。利用中のサービスの公式サイトやマイページで、最新の案内を確認してください。</p>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/6995262/pexels-photo-6995262.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="容器に入った作り置き料理">
+<figcaption>Photo: Julia M Cameron / Pexels</figcaption>
+</figure>
 
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">冷凍庫の容量管理もセットで考える</h2>
-    <p>スキップを使うかどうかは、冷凍庫の空き具合とセットで判断するのがおすすめです。冷凍弁当の容器は1食ごとに場所を取るため、消費が追いつかないまま届くと入りきらなくなります。</p>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>届く前に、冷凍庫に「次回分が入るスペース」があるか目視で確認する習慣をつける</li>
-      <li>在庫が増えてきたら、スキップよりも先に配送間隔を延ばす・食数を減らす変更ができないか確認する</li>
-      <li>賞味期限は冷凍でも有限です。届いた順に奥へ、新しいものを手前へ置かないなど、古いものから食べる並び替えを意識する</li>
-      <li>容器のサイズはサービスで異なります。冷凍庫が小さい家庭は、申し込み前に1食分の容器サイズを確認しておくと失敗が減ります</li>
-    </ul>
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#s1">スキップ・休止・解約は別の手続き</a></li>
+<li><a href="#s2">締切日（何日前までか）を必ず確認する</a></li>
+<li><a href="#s3">冷凍庫の容量管理もセットで考える</a></li>
+<li><a href="#s4">解約前にチェックしたいこと</a></li>
+</ol>
+</nav>
 
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">解約前にチェックしたいこと</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>最低利用回数や利用期間の条件がないか（ある場合は解約のタイミングに注意）</li>
-      <li>保有しているポイントやクーポンが、解約で失効しないか</li>
-      <li>解約と退会（アカウント削除）は別扱いのサービスもある</li>
-      <li>解約後も、購入履歴や領収書が必要になる場面があるか</li>
-    </ul>
-    <p class="text-sm text-stone-500">※手続きの方法や締切日はサービスごとに異なり、時期によって変わります。本記事は一般的な仕組みの紹介です。実際の手続きは、各サービスの公式サイト・マイページの最新案内でご確認ください。栄養や食事内容について気になる方は、医師・管理栄養士にご相談ください。</p>
-  </div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="erabikata.html" class="text-stone-600 font-bold underline">宅食サービスの選び方｜冷凍弁当のタイプと定期便の仕組み</a></li>
-      <li><a href="hikaku.html" class="text-stone-600 font-bold underline">冷凍宅配弁当を比較するときのポイント｜1食あたり価格と送料の見方</a></li>
-      <li><a href="nosh.html" class="text-stone-600 font-bold underline">nosh（ナッシュ）の特徴と向いている人｜選べる冷凍宅配弁当を解説</a></li>
-      <li><a href="hikaku3.html" class="text-stone-600 font-bold underline">宅食サービス3タイプ比較｜冷凍弁当・冷蔵弁当・食材セットの違いと選び方</a></li>
-    </ul>
-  </div>
+<div class="prose">
 
+<section id="s1">
+<h2><span class="no">01</span>スキップ・休止・解約は別の手続き</h2>
+<p>宅食の定期便には、配送を調整するための仕組みが用意されているのが一般的です。似た言葉でも意味が違うため、使い分けを整理します。用語や細かいルールはサービスごとに異なるので、ここでは一般的な考え方として紹介します。</p>
+<ul>
+<li><strong>スキップ</strong>：次回の1回分だけ配送を飛ばすこと。契約は続いたまま、次々回から通常どおり届きます。在庫がたまったときや旅行で不在のときに使います</li>
+<li><strong>休止（一時停止）</strong>：しばらくの間、配送そのものを止めること。再開の手続きをすると同じ契約のまま再開できるのが一般的です</li>
+<li><strong>解約</strong>：定期便の契約を終了すること。再び使う場合は新規の申し込みが必要になり、初回割引などは対象外になることがあります</li>
+</ul>
+<p>このほか、「配送間隔の変更（週1回→隔週など）」や「1回の食数の変更」で消費ペースに合わせる方法もあります。解約までしなくても、間隔を延ばすだけで続けやすくなるケースは少なくありません。</p>
+</section>
 
-  <div class="mt-8 text-center">
-    <a href="index.html#articles" class="text-lime-700 font-bold underline">記事一覧に戻る</a>
-  </div>
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/6995259/pexels-photo-6995259.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="容器に分けられた作り置きの食事">
+<figcaption>Photo: Julia M Cameron / Pexels</figcaption>
+</figure>
+
+<section id="s2">
+<h2><span class="no">02</span>締切日（何日前までか）を必ず確認する</h2>
+<p>スキップや解約の手続きには、次回お届け予定日を基準にした<strong>締切日</strong>が設定されているのが一般的です。締切を過ぎると、その回の配送と請求が確定してしまうため注意が必要です。</p>
+<ul>
+<li>締切は「お届け予定日の数日前まで」とされることが多く、日数はサービスごとに異なります</li>
+<li>手続きはマイページから行えるサービスが多い一方、解約だけは電話や問い合わせフォームが必要な場合もあります</li>
+<li>手続き完了のメールや画面の表示で、実際に反映されたかを確認する</li>
+<li>締切日はマイページの「次回お届け内容」の画面などに表示されていることが多いので、申し込み直後に一度確認しておくと安心です</li>
+</ul>
+<p>具体的な日数や手順はサービスごとに異なり、変更されることもあります。利用中のサービスの公式サイトやマイページで、最新の案内を確認してください。</p>
+</section>
+
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>定期便でつまずきやすいのは、味よりも「締切日を過ぎてしまった」という手続き面です。編集部では、申し込み直後に次回お届け予定日と締切日をカレンダーに控えることを、どの記事でも繰り返しお伝えしています。小さな習慣ですが、在庫がたまる失敗を防ぐのに役立ちます。</p>
+<p class="sign">─ 健康ごはん編集部</p>
+</div>
+
+<section id="s3">
+<h2><span class="no">03</span>冷凍庫の容量管理もセットで考える</h2>
+<p>スキップを使うかどうかは、冷凍庫の空き具合とセットで判断するのがおすすめです。冷凍弁当の容器は1食ごとに場所を取るため、消費が追いつかないまま届くと入りきらなくなります。</p>
+<ul>
+<li>届く前に、冷凍庫に「次回分が入るスペース」があるか目視で確認する習慣をつける</li>
+<li>在庫が増えてきたら、スキップよりも先に配送間隔を延ばす・食数を減らす変更ができないか確認する</li>
+<li>賞味期限は冷凍でも有限です。届いた順に奥へ、新しいものを手前へ置かないなど、古いものから食べる並び替えを意識する</li>
+<li>容器のサイズはサービスで異なります。冷凍庫が小さい家庭は、申し込み前に1食分の容器サイズを確認しておくと失敗が減ります</li>
+</ul>
+</section>
+
+<section id="s4">
+<h2><span class="no">04</span>解約前にチェックしたいこと</h2>
+<ul>
+<li>最低利用回数や利用期間の条件がないか（ある場合は解約のタイミングに注意）</li>
+<li>保有しているポイントやクーポンが、解約で失効しないか</li>
+<li>解約と退会（アカウント削除）は別扱いのサービスもある</li>
+<li>解約後も、購入履歴や領収書が必要になる場面があるか</li>
+</ul>
+<p class="note">※手続きの方法や締切日はサービスごとに異なり、時期によって変わります。本記事は一般的な仕組みの紹介です。実際の手続きは、各サービスの公式サイト・マイページの最新案内でご確認ください。栄養や食事内容について気になる方は、医師・管理栄養士にご相談ください。</p>
+</section>
+
+</div>
+
+<div class="author-box">
+<div class="author-mark">健</div>
+<div>
+<h3>健康ごはん編集部</h3>
+<p>宅食（冷凍宅配弁当）と日々の食事づくりをテーマに、各サービスの公式情報や公的機関の案内をもとに記事を編集しています。栄養に関する内容は一般的な知識の紹介としてまとめ、価格や条件は申し込み前に公式サイトで確認できるよう出典を明記しています。</p>
+</div>
+</div>
+
+<nav class="prevnext">
+<a href="erabikata.html"><span class="dir">← 前の記事</span><span class="ttl">宅食サービスの選び方｜冷凍弁当のタイプと定期便の仕組み</span></a>
+<a href="hikaku.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">冷凍宅配弁当を比較するときのポイント｜1食あたり価格と送料の見方</span></a>
+</nav>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="erabikata.html">宅食サービスの選び方｜冷凍弁当のタイプと定期便の仕組み<span class="arr">→</span></a></li>
+<li><a href="hikaku.html">冷凍宅配弁当を比較するときのポイント｜1食あたり価格と送料の見方<span class="arr">→</span></a></li>
+<li><a href="nosh.html">nosh（ナッシュ）の特徴と向いている人｜選べる冷凍宅配弁当を解説<span class="arr">→</span></a></li>
+<li><a href="hikaku3.html">宅食サービス3タイプ比較｜冷凍弁当・冷蔵弁当・食材セットの違いと選び方<span class="arr">→</span></a></li>
+</ul>
+</div>
 </main>
 
-<footer class="bg-white border-t border-lime-100">
-  <div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-    <p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-    <p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-    <p>© 健康ごはん編集部</p>
-  </div>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">宅食・健康ごはん<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 健康ごはん編集部</p>
+</div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>

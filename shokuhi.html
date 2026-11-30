@@ -5,75 +5,152 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>食費と健康のバランスの取り方｜宅食・健康ごはんナビ</title>
 <meta name="description" content="外食・自炊・宅食それぞれのコストの特徴と、無理なく続けるための食費配分の考え方を解説。単価だけでなく、時間や食材ロスを含めたトータルで考える方法を紹介します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F7FBEF] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-white border-b border-lime-100 sticky top-0 z-40">
-  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="font-bold text-lg text-stone-800">宅食・健康ごはん<span class="text-lime-600">ナビ</span></a>
-    <nav class="text-sm space-x-4">
-      <a href="index.html#articles" class="text-stone-600 hover:text-lime-700">記事一覧</a>
-      <a href="privacy.html" class="text-stone-600 hover:text-lime-700">運営者情報</a>
-    </nav>
-  </div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">宅食・健康ごはん<span class="accent">ナビ</span><small>TAKUSHOKU NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-  <p class="text-xs font-bold text-lime-700 bg-lime-50 inline-block px-2 py-1 rounded">食費の考え方</p>
-  <h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">食費と健康のバランスの取り方｜外食・自炊・宅食のコスト比較の考え方</h1>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>食費の考え方</span><span class="sep">›</span><span>食費と健康のバランスの取り方</span>
+</nav>
 
-  <div class="bg-white rounded-2xl border border-lime-100 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">1食あたりコストの目安（考え方）</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li><strong>自炊</strong>：食材費だけなら1食数百円程度に抑えやすい。ただし買い物・調理・後片付けの時間と、使い切れなかった食材のロスがコストに含まれる</li>
-      <li><strong>宅食（冷凍宅配弁当）</strong>：1食あたり数百円台〜1,000円前後が目安（送料別）。調理時間はほぼゼロで、献立を考える負担も小さい</li>
-      <li><strong>外食・中食</strong>：1食700円〜1,500円程度が目安のことが多い。手間は最小だが、続くと総額が大きくなりやすい</li>
-    </ul>
-    <p>単純な単価比較では自炊が有利ですが、「疲れて自炊できず、結局コンビニで割高な買い方をした」「食材を腐らせて捨てた」というロスまで含めると、差は縮まります。大切なのは、自分の生活で実際に続く形かどうかです。</p>
+<span class="kicker">食費の考え方</span>
+<h1 class="article-title">食費と健康のバランスの取り方｜外食・自炊・宅食のコスト比較の考え方</h1>
+<p class="lede">外食・自炊・宅食それぞれのコストの特徴と、無理なく続けるための食費配分の考え方を解説。単価だけでなく、時間や食材ロスを含めたトータルで考える方法を紹介します。</p>
+<div class="byline">
+<span class="who">健康ごはん編集部</span>
+<span>公開：2026年11月25日</span>
+<span>読了目安：約4分</span>
+</div>
 
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">組み合わせの配分を決める</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>週の夕食7回のうち、宅食2〜3回・自炊3〜4回・外食1回など、ざっくりした配分を先に決める</li>
-      <li>残業が多い曜日など、疲れがたまる日を宅食担当にすると無理がない</li>
-      <li>外食は「ごほうび」として予定に入れておくと、衝動的な利用が減りやすい</li>
-      <li>月に1度、実際の食費を振り返り、配分を微調整する</li>
-    </ul>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/4230810/pexels-photo-4230810.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="木のボウルに入ったチキンサラダ">
+<figcaption>Photo: Pexels</figcaption>
+</figure>
 
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">無理なく続けるための考え方</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>食費の節約だけを優先すると、食事の楽しみが減って長続きしにくい</li>
-      <li>「バランスのよい食事を続けやすくする仕組み」に宅食を使う、という位置づけが現実的</li>
-      <li>節約できた時間で休息や運動などに充てることも、広い意味での健康づくりにつながる</li>
-      <li>家計に占める食費の割合は世帯構成で大きく異なるため、他世帯の平均と比べ過ぎない</li>
-    </ul>
-    <p class="text-sm text-stone-500">※金額は一般的な目安であり、地域や店舗・サービスによって異なります。栄養や食事内容について気になる方は、医師・管理栄養士にご相談ください。</p>
-  </div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-lime-500 pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="nosh.html" class="text-stone-600 font-bold underline">nosh（ナッシュ）の特徴と向いている人｜選べる冷凍宅配弁当を解説</a></li>
-      <li><a href="hikaku3.html" class="text-stone-600 font-bold underline">宅食サービス3タイプ比較｜冷凍弁当・冷蔵弁当・食材セットの違いと選び方</a></li>
-      <li><a href="erabikata.html" class="text-stone-600 font-bold underline">宅食サービスの選び方｜冷凍弁当のタイプと定期便の仕組み</a></li>
-      <li><a href="hikaku.html" class="text-stone-600 font-bold underline">冷凍宅配弁当を比較するときのポイント｜1食あたり価格と送料の見方</a></li>
-    </ul>
-  </div>
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#s1">1食あたりコストの目安（考え方）</a></li>
+<li><a href="#s2">組み合わせの配分を決める</a></li>
+<li><a href="#s3">無理なく続けるための考え方</a></li>
+</ol>
+</nav>
 
+<div class="prose">
 
-  <div class="mt-8 text-center">
-    <a href="index.html#articles" class="text-lime-700 font-bold underline">記事一覧に戻る</a>
-  </div>
+<section id="s1">
+<h2><span class="no">01</span>1食あたりコストの目安（考え方）</h2>
+<ul>
+<li><strong>自炊</strong>：食材費だけなら1食数百円程度に抑えやすい。ただし買い物・調理・後片付けの時間と、使い切れなかった食材のロスがコストに含まれる</li>
+<li><strong>宅食（冷凍宅配弁当）</strong>：1食あたり数百円台〜1,000円前後が目安（送料別）。調理時間はほぼゼロで、献立を考える負担も小さい</li>
+<li><strong>外食・中食</strong>：1食700円〜1,500円程度が目安のことが多い。手間は最小だが、続くと総額が大きくなりやすい</li>
+</ul>
+<p>単純な単価比較では自炊が有利ですが、「疲れて自炊できず、結局コンビニで割高な買い方をした」「食材を腐らせて捨てた」というロスまで含めると、差は縮まります。大切なのは、自分の生活で実際に続く形かどうかです。</p>
+</section>
+
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/4262012/pexels-photo-4262012.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="料理が並んだ食卓を囲む人々">
+<figcaption>Photo: August de Richelieu / Pexels</figcaption>
+</figure>
+
+<section id="s2">
+<h2><span class="no">02</span>組み合わせの配分を決める</h2>
+<ul>
+<li>週の夕食7回のうち、宅食2〜3回・自炊3〜4回・外食1回など、ざっくりした配分を先に決める</li>
+<li>残業が多い曜日など、疲れがたまる日を宅食担当にすると無理がない</li>
+<li>外食は「ごほうび」として予定に入れておくと、衝動的な利用が減りやすい</li>
+<li>月に1度、実際の食費を振り返り、配分を微調整する</li>
+</ul>
+</section>
+
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>食費の記事で編集部がいつも添えるのは、「他世帯の平均と比べ過ぎない」という一文です。世帯構成や生活リズムが違えば、ちょうどよい配分も変わります。単価の安さだけでなく、時間と食材ロスまで含めたトータルで考える視点を、この記事では大切にしています。</p>
+<p class="sign">─ 健康ごはん編集部</p>
+</div>
+
+<section id="s3">
+<h2><span class="no">03</span>無理なく続けるための考え方</h2>
+<ul>
+<li>食費の節約だけを優先すると、食事の楽しみが減って長続きしにくい</li>
+<li>「バランスのよい食事を続けやすくする仕組み」に宅食を使う、という位置づけが現実的</li>
+<li>節約できた時間で休息や運動などに充てることも、広い意味での健康づくりにつながる</li>
+<li>家計に占める食費の割合は世帯構成で大きく異なるため、他世帯の平均と比べ過ぎない</li>
+</ul>
+<p class="note">※金額は一般的な目安であり、地域や店舗・サービスによって異なります。栄養や食事内容について気になる方は、医師・管理栄養士にご相談ください。</p>
+</section>
+
+</div>
+
+<div class="author-box">
+<div class="author-mark">健</div>
+<div>
+<h3>健康ごはん編集部</h3>
+<p>宅食（冷凍宅配弁当）と日々の食事づくりをテーマに、各サービスの公式情報や公的機関の案内をもとに記事を編集しています。栄養に関する内容は一般的な知識の紹介としてまとめ、価格や条件は申し込み前に公式サイトで確認できるよう出典を明記しています。</p>
+</div>
+</div>
+
+<nav class="prevnext">
+<a href="jitan.html"><span class="dir">← 前の記事</span><span class="ttl">宅食と時短家電の組み合わせ｜電子レンジ活用と作り置きの併用</span></a>
+<a href="nosh.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">nosh（ナッシュ）の特徴と向いている人｜選べる冷凍宅配弁当を解説</span></a>
+</nav>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="nosh.html">nosh（ナッシュ）の特徴と向いている人｜選べる冷凍宅配弁当を解説<span class="arr">→</span></a></li>
+<li><a href="hikaku3.html">宅食サービス3タイプ比較｜冷凍弁当・冷蔵弁当・食材セットの違いと選び方<span class="arr">→</span></a></li>
+<li><a href="erabikata.html">宅食サービスの選び方｜冷凍弁当のタイプと定期便の仕組み<span class="arr">→</span></a></li>
+<li><a href="hikaku.html">冷凍宅配弁当を比較するときのポイント｜1食あたり価格と送料の見方<span class="arr">→</span></a></li>
+</ul>
+</div>
 </main>
 
-<footer class="bg-white border-t border-lime-100">
-  <div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-    <p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-    <p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-    <p>© 健康ごはん編集部</p>
-  </div>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">宅食・健康ごはん<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 健康ごはん編集部</p>
+</div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
