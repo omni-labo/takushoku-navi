@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宅食の費用計算ツール｜週の回数と1食単価から月額・年額と自炊との差が分かる｜宅食・健康ごはんナビ</title>
+<meta name="description" content="週の利用回数・1食単価・人数を入れるだけで宅食の月額・年額の目安と自炊との差額を計算できる無料ツール。単価は入力例として自由に変更できます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- tech-seo:2026-12-05 -->
+<link rel="canonical" href="https://omni-labo.github.io/takushoku-navi/takushoku-hiyou-keisan.html">
+<meta property="og:title" content="宅食の費用計算ツール｜週の回数と1食単価から月額・年額と自炊との差が分かる｜宅食・健康ごはんナビ">
+<meta property="og:description" content="週の利用回数・1食単価・人数を入れるだけで宅食の月額・年額の目安と自炊との差額を計算できる無料ツール。単価は入力例として自由に変更できます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/takushoku-navi/takushoku-hiyou-keisan.html">
+<meta property="og:site_name" content="宅食・健康ごはんナビ">
+<meta property="og:image" content="https://images.pexels.com/photos/4230810/pexels-photo-4230810.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="宅食の費用計算ツール｜週の回数と1食単価から月額・年額と自炊との差が分かる｜宅食・健康ごはんナビ">
+<meta name="twitter:description" content="週の利用回数・1食単価・人数を入れるだけで宅食の月額・年額の目安と自炊との差額を計算できる無料ツール。単価は入力例として自由に変更できます。">
+<meta name="twitter:image" content="https://images.pexels.com/photos/4230810/pexels-photo-4230810.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+
+
+</head>
+<style>
+.tool-box{border:2px solid #26241f;border-radius:12px;padding:20px 18px;margin:24px 0;background:#fffdf6}
+.tool-box label{display:block;font-weight:700;margin:14px 0 4px}
+.tool-box input,.tool-box select{width:100%;max-width:320px;padding:10px;font-size:16px;border:1px solid #999;border-radius:8px;box-sizing:border-box}
+.tool-box .row{display:flex;gap:12px;flex-wrap:wrap}.tool-box .row>div{flex:1;min-width:140px}
+.tool-result{margin-top:18px;padding:16px;background:#f3efe4;border-radius:10px;font-size:17px;line-height:1.9}
+.tool-result strong{font-size:22px}
+.tool-note{font-size:13px;color:#555;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">宅食・健康ごはん<span class="accent">ナビ</span><small>TAKUSHOKU NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap-narrow">
+<nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>無料計算ツール</span><span class="sep">›</span><span>宅食の費用計算ツール</span></nav>
+<span class="kicker">無料計算ツール</span>
+<h1 class="article-title">宅食の費用計算ツール</h1>
+<p class="lede">週の利用回数・1食単価・人数を入れるだけで宅食の月額・年額の目安と自炊との差額を計算できる無料ツール。単価は入力例として自由に変更できます。</p>
+<div class="byline"><span class="who">健康ごはん編集部</span><span>公開：2026年12月17日</span><span>無料ツール</span></div>
+<div class="prose">
+
+<section id="s1"><h2><span class="no">01</span>宅食は月いくらかかる？</h2>
+<p>週の利用回数・1食単価・人数を入れると、月額・年額の目安と、自炊した場合との差額を計算します。単価はあくまで入力例です。検討中のサービスの実際の価格（送料込みの1食あたり）に置き換えてください。入力内容は送信・保存されません。</p>
+<div class="tool-box">
+<div class="row">
+<div><label for="times">週の利用回数（回）</label><input id="times" type="number" min="0" max="21" value="5"></div>
+<div><label for="price">宅食の1食単価（円・入力例）</label><input id="price" type="number" min="0" step="10" value="700"></div>
+<div><label for="people">人数（人）</label><input id="people" type="number" min="1" max="10" value="2"></div>
+<div><label for="home">自炊の1食材料費（円・入力例）</label><input id="home" type="number" min="0" step="10" value="300"></div>
+</div>
+<div class="tool-result" id="r3"></div>
+<p class="tool-note">※1か月は52週÷12か月＝約4.33週として計算しています。送料・定期割引・初回割引は含みません。単価に送料を割り振った額を入れると、より実態に近づきます。自炊との比較は材料費のみで、調理時間や光熱費、水道代は含みません。</p>
+</div>
+</section>
+<section id="s2"><h2><span class="no">02</span>比べるときのポイント</h2>
+<p>宅食の費用は「1食単価×回数」だけでなく、送料の有無、最低注文数、スキップ・解約の条件で変わります。まずは週の回数を少なめに設定して試し、家計に合うか確認するのがおすすめです。サービスの選び方は<a href="erabikata.html">宅食の選び方</a>、食費全体の考え方は<a href="shokuhi.html">食費と健康のバランスの取り方</a>の記事もご覧ください。</p>
+</section>
+<script>
+function yen(n){return Math.round(n).toLocaleString('ja-JP')+'円';}
+function calc3(){
+  var t=Number(document.getElementById('times').value)||0;
+  var p=Number(document.getElementById('price').value)||0;
+  var n=Math.max(1,Number(document.getElementById('people').value)||1);
+  var h=Number(document.getElementById('home').value)||0;
+  var mealsMonth=t*n*52/12, mealsYear=t*n*52;
+  var m=mealsMonth*p, y=mealsYear*p, hm=mealsMonth*h;
+  document.getElementById('r3').innerHTML=
+    '月の食数：約<strong>'+mealsMonth.toFixed(1)+'食</strong><br>'+
+    '宅食の月額目安：<strong>'+yen(m)+'</strong>／年額目安：<strong>'+yen(y)+'</strong><br>'+
+    '同じ食数を自炊した場合（材料費のみ）：月 約'+yen(hm)+'<br>'+
+    '差額：月 約<strong>'+yen(m-hm)+'</strong>（1食あたり '+yen(p-h)+' の差）';
+}
+['times','price','people','home'].forEach(function(id){document.getElementById(id).addEventListener('input',calc3);});
+calc3();
+</script>
+
+</div>
+<section><h2>おすすめのサービス（PR）</h2>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5928788&p_id=4793&pc_id=12663&pl_id=63127" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>ウェルネスダイニングの宅配食をチェックする</a><img src="//i.moshimo.com/af/i/impression?a_id=5928788&p_id=4793&pc_id=12663&pl_id=63127" width="1" height="1" style="border:none;" loading="lazy"></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5926957&p_id=170&pc_id=185&pl_id=4064" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>Amazonで食品・キッチン用品を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5926957&p_id=170&pc_id=185&pl_id=4064" width="1" height="1" style="border:none;" loading="lazy"></p>
+</section>
+</main>
+
+
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">宅食・健康ごはん<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 健康ごはん編集部</p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
+</body>
+</html>
